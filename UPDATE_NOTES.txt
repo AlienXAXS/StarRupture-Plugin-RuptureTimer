@@ -1,3 +1,1 @@
-- Needs mod loader v1.23.0 or newer
-- The log now notes when the first wave timer update from the server arrives on a client
-- You can now install and update it from the mod loader's Browse list.
+- The log now notes when the wave timer first reaches you, to help sort out a timer that isn't showing.
