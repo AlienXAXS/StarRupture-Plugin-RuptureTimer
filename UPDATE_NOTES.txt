@@ -1,1 +1,2 @@
 - The log now notes when the wave timer first reaches you, to help sort out a timer that isn't showing.
+- Needs Mod Loader v1.23.0 or newer
