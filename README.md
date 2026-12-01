@@ -70,6 +70,8 @@ a negative or invented number.
 
 Requires [StarRupture-ModLoader](https://github.com/AlienXAXS/StarRupture-ModLoader) v1.23.0 or later.
 
+You can install and update RuptureTimer from the mod loader's Browse list. To install by hand instead:
+
 Copy the matching DLL into the game's `Plugins/` directory next to `dwmapi.dll`:
 
 - Players and listen-server hosts: `RuptureTimer-Client.dll` → rename to `RuptureTimer.dll`
@@ -199,6 +201,8 @@ in the Plugin SDK repo, which is the source of truth for `plugin_interface.h`.
 ## Reporting Bugs
 
 Found a bug? [Report it on GitHub](https://github.com/AlienXAXS/StarRupture-Plugin-RuptureTimer/issues) and attach your `ModLoader.log` (in `<game>\StarRupture\Binaries\Win64\ModLoader\Logs\`).
+
+- If the timer isn't showing on a client, check the log for a line saying the first wave update from the server arrived. If it is missing, the server's wave data has not reached you yet.
 
 ## Credits
 
