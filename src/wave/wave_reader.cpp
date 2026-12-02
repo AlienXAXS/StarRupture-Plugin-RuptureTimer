@@ -28,8 +28,7 @@ namespace RuptureTimer
 		// ---------------------------------------------------------------------
 		// UCrEnviroWaveTimerSubsystem: the fields below live inside the SDK's
 		// Pad_30[0x60], so there are no names to use. Their offsets come from the
-		// loader's map for the running build (wave_fields.h), taken from the IDA
-		// dump (UCrEnviroWaveTimerSubsystem/types.h) on CL-127004.
+		// loader's version map for the running build (wave_fields.h).
 		//
 		// NextWaveTimer is the authority's live countdown: Initialize and
 		// OnWaveFinished set it to WaitingDuration, Tick decrements it while
@@ -65,10 +64,10 @@ namespace RuptureTimer
 			LOG_DEBUG("WaveReader (calm): %s", buf);
 		}
 
-		// Only trust the offsets above if the one field the SDK *does* name lands
-		// where the dump says it does. A re-dump that shifts the layout fails
-		// this and the plugin quietly falls back to the replicated actor rather
-		// than reading rubbish.
+		// Cross-check of the map row: only trust the offsets above if the one
+		// field the SDK *does* name lands where the map says it does. A row that
+		// is off for this build fails this and the plugin quietly falls back to
+		// the replicated actor rather than reading rubbish.
 		bool TimerSubsystemLayoutMatches(const SDK::UCrEnviroWaveTimerSubsystem* ts,
 		                                 const SDK::ACrWaveTimerActor* expectedActor)
 		{

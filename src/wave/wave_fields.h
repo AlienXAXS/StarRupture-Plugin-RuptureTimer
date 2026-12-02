@@ -84,7 +84,7 @@ namespace RuptureTimer::Fields
 	}
 
 	// Asks the loader for every row above. False when any did not resolve; the
-	// loader has then recorded the failure and refuses the plugin.
+	// loader has then turned off the feature that row belongs to.
 	inline bool Resolve(IPluginSelf* self, IPluginHookScanner* scanner)
 	{
 		return PluginMap::ResolveFields(scanner, self,
