@@ -1,6 +1,6 @@
 # RuptureTimer
 
-A [StarRupture ModLoader](https://github.com/AlienXAXS/StarRupture-ModLoader) plugin that shows what
+A [StarRupture ModLoader](https://github.com/StarRupture-ModLoader/StarRupture-ModLoader) plugin that shows what
 the Rupture Wave is doing right now, how long until it changes, and what comes next — as a stylish,
 configurable in-game overlay.
 
@@ -68,7 +68,7 @@ a negative or invented number.
 
 ## Installation
 
-Requires [StarRupture-ModLoader](https://github.com/AlienXAXS/StarRupture-ModLoader) v1.23.0 or later.
+Requires [StarRupture-ModLoader](https://github.com/StarRupture-ModLoader/StarRupture-ModLoader) v1.23.0 or later.
 
 You can install and update RuptureTimer from the mod loader's Browse list. To install by hand instead:
 
@@ -154,8 +154,8 @@ Output lands at `build/<Configuration>/Plugins/RuptureTimer.dll`.
 ### Requirements
 
 - Visual Studio 2022 (MSVC v143, C++20)
-- [StarRupture-Game-SDK](https://github.com/AlienXAXS/StarRupture-Game-SDK)
-- [StarRupture-Plugin-SDK](https://github.com/AlienXAXS/StarRupture-Plugin-SDK)
+- [StarRupture-Game-SDK](https://github.com/StarRupture-ModLoader/StarRupture-Game-SDK)
+- [StarRupture-Plugin-SDK](https://github.com/StarRupture-ModLoader/StarRupture-Plugin-SDK)
 
 Both SDKs are consumed from **sibling checkouts** — they are not vendored into this repo:
 
@@ -195,12 +195,12 @@ contains a strictly higher semver.
 ## API reference
 
 The full plugin API — hooks, config system, pattern scanner, ImGui, networking — is documented in
-[PluginDevelopment.md](https://github.com/AlienXAXS/StarRupture-Plugin-SDK/blob/main/PluginDevelopment.md)
+[PluginDevelopment.md](https://github.com/StarRupture-ModLoader/StarRupture-Plugin-SDK/blob/main/PluginDevelopment.md)
 in the Plugin SDK repo, which is the source of truth for `plugin_interface.h`.
 
 ## Reporting Bugs
 
-Found a bug? [Report it on GitHub](https://github.com/AlienXAXS/StarRupture-Plugin-RuptureTimer/issues) and attach your `ModLoader.log` (in `<game>\StarRupture\Binaries\Win64\ModLoader\Logs\`).
+Found a bug? [Report it on GitHub](https://github.com/StarRupture-ModLoader/StarRupture-Plugin-RuptureTimer/issues) and attach your `ModLoader.log` (in `<game>\StarRupture\Binaries\Win64\ModLoader\Logs\`).
 
 - If the timer isn't showing on a client, check the log for a line saying the first wave update from the server arrived. If it is missing, the server's wave data has not reached you yet.
 
