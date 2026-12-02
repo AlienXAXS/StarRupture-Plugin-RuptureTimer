@@ -1,2 +1,3 @@
+- Version map: now gets its game data from the version object map (version map), so it keeps working after a game update. If the loader has no rows for a game build, the timer stays off until the version map is updated.
 - The log now notes when the wave timer first reaches you, to help sort out a timer that isn't showing.
 - Needs Mod Loader v1.23.0 or newer (the dedicated-server build needs v1.27.0 or newer)
