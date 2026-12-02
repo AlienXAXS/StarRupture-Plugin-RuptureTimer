@@ -75,7 +75,7 @@ You can install and update RuptureTimer from the mod loader's Browse list. To in
 Copy the matching DLL into the game's `Plugins/` directory next to `dwmapi.dll`:
 
 - Players and listen-server hosts: `RuptureTimer-Client.dll` → rename to `RuptureTimer.dll`
-- Dedicated servers: `RuptureTimer-Server.dll` → rename to `RuptureTimer.dll`
+- Dedicated servers: `RuptureTimer-Server.dll` → rename to `RuptureTimer.dll` (needs Mod Loader v1.27.0 or later)
 
 The release ZIPs already contain a correctly named `Plugins\RuptureTimer.dll` plus the sidecar that
 wires up auto-updates, so installing from the ZIP is easier.

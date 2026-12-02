@@ -250,7 +250,7 @@ extern "C" {
 			// below is registered either way and idles while the timer is off.
 			g_featureLive = RuptureTimer::Fields::WaveTimer.On();
 			if (!g_featureLive)
-				LOG_WARN("The rupture timer is off: the game update moved something it reads, or the server turned it off");
+				LOG_WARN("The rupture timer is off: the game update moved something it reads, the server turned it off, or (dedicated server) Mod Loader is older than v1.27.0");
 
 			auto* hooks = self->hooks;
 			if (!hooks || !hooks->World)
